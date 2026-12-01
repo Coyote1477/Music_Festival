@@ -1,2 +1,1 @@
-Website that let you get tickets and see the itinerary about a festival.
-First experience with JavaScript and SCSS.
+A music festival website where you can see the lineup and schedule and find ticket information. My first project using JavaScript and SCSS.
